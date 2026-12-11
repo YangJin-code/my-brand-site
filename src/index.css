@@ -76,7 +76,7 @@ html.lang-fade .footer {
 .reveal {
   opacity: 0;
   transform: translateY(20px);
-  transition: opcity 0.6s ease, transform 0.6s ease;
+  transition: opacity 0.6s ease, transform 0.6s ease;
   transition-delay: var(--delay, 0s);
 }
 
@@ -92,19 +92,35 @@ html.lang-fade .footer {
   justify-content: space-between;
   align-items: flex-end;
   margin-bottom: 60px;
+  position: relative;
 }
 
 .section-title .eyebrow {
+  position: relative;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 3px;
   color: #555;
 }
+.section-title .eyebrow::after {
+  display: block;
+  content:"";
+  position: absolute;
+  width: 8px;
+  height: 26px;
+  background-color: var(--point);
+  left: -30px;
+  top: 0;
+}
 
 .section-title h2 {
   font-size: 48px;
+  margin: 17px 0 50px;
 }
-
+.section-title h2 span{
+  display: block;
+  
+}
 
 /* btn */
 .btn {
@@ -157,4 +173,19 @@ html.lang-fade .footer {
 .btn.white:hover {
   color: #111;
   border-color: #fff;
+}
+.btn.sm {
+  border: none;
+  font-size: 16px;
+  border-bottom: 1px solid #111;
+  border-radius: 0;
+  padding: 5px 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btn.sm:hover {
+  color:inherit
+}
+.btn.sm::before {
+  display: none;
 }
