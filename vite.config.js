@@ -4,9 +4,7 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  dev: {
-    sourcemap: {
-      css: true
-    }
+  css:{
+    devSourcemap:true
   }
 })
