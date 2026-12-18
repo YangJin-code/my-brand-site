@@ -3,7 +3,7 @@ import './Footer.css'
 import Logo from '../common/Logo'
 import { useTranslation } from 'react-i18next'
 
-const menuIds = ['about', 'business', 'about', 'sustain', 'projects', 'news', 'contact']
+const menuIds = ['about', 'business', 'about', 'sustain', 'projects','recruit','news'  ]
 
 const Footer = () => {
   const [isOpen, setIsOpen] = useState(false)
@@ -84,7 +84,9 @@ const Footer = () => {
           {t('footer.copy')}
         </p>
       </div>
-      <a href="#top" className={showTop? 'top-btn show':'top-btn'}>
+      <a href="#top"
+      onClick={scrollToTop}
+      className={showTop? 'top-btn show':'top-btn'}>
         TOP
       </a>
     </footer>
